@@ -1,0 +1,217 @@
+{
+  "complete": true,
+  "total_outputs": 144,
+  "independent_cases": 12,
+  "seeds": 2,
+  "stats": {
+    "base/P0": {
+      "n": 24,
+      "independent_cases": 12,
+      "length_pass": 0,
+      "six_paragraphs": 24,
+      "repeat_flags": 0,
+      "token_caps": 0,
+      "missing_name_outputs": 0,
+      "explicit_relation_warnings": 0,
+      "mechanical_joint_pass": 0,
+      "mean_words": 368.5,
+      "mean_ndl": 0.7570323475272978,
+      "ndl_ge90": 0,
+      "length_and_ndl90": 0,
+      "wall_seconds_p50": 8.741718625009526,
+      "wall_seconds_p95": 11.898531791986898,
+      "paid_api_usd": 0,
+      "automatic_retries": 0,
+      "quality_accepted_count": null,
+      "hardware_energy_cost": null,
+      "semantic_review": "not included in automatic joint pass"
+    },
+    "base/P1": {
+      "n": 24,
+      "independent_cases": 12,
+      "length_pass": 2,
+      "six_paragraphs": 24,
+      "repeat_flags": 0,
+      "token_caps": 0,
+      "missing_name_outputs": 0,
+      "explicit_relation_warnings": 1,
+      "mechanical_joint_pass": 2,
+      "mean_words": 297.5,
+      "mean_ndl": 0.7805679667605846,
+      "ndl_ge90": 0,
+      "length_and_ndl90": 0,
+      "wall_seconds_p50": 6.621438978530932,
+      "wall_seconds_p95": 9.821363750030287,
+      "paid_api_usd": 0,
+      "automatic_retries": 0,
+      "quality_accepted_count": null,
+      "hardware_energy_cost": null,
+      "semantic_review": "not included in automatic joint pass"
+    },
+    "sft_original300/P0": {
+      "n": 24,
+      "independent_cases": 12,
+      "length_pass": 3,
+      "six_paragraphs": 8,
+      "repeat_flags": 0,
+      "token_caps": 0,
+      "missing_name_outputs": 0,
+      "explicit_relation_warnings": 0,
+      "mechanical_joint_pass": 1,
+      "mean_words": 118.25,
+      "mean_ndl": 0.8448543537809726,
+      "ndl_ge90": 2,
+      "length_and_ndl90": 0,
+      "wall_seconds_p50": 3.405680374999065,
+      "wall_seconds_p95": 5.642343125073239,
+      "paid_api_usd": 0,
+      "automatic_retries": 0,
+      "quality_accepted_count": null,
+      "hardware_energy_cost": null,
+      "semantic_review": "not included in automatic joint pass"
+    },
+    "sft_original300/P1": {
+      "n": 24,
+      "independent_cases": 12,
+      "length_pass": 2,
+      "six_paragraphs": 11,
+      "repeat_flags": 0,
+      "token_caps": 0,
+      "missing_name_outputs": 0,
+      "explicit_relation_warnings": 1,
+      "mechanical_joint_pass": 0,
+      "mean_words": 108.41666666666667,
+      "mean_ndl": 0.8447626677497999,
+      "ndl_ge90": 1,
+      "length_and_ndl90": 0,
+      "wall_seconds_p50": 2.94101325009251,
+      "wall_seconds_p95": 5.860396416974254,
+      "paid_api_usd": 0,
+      "automatic_retries": 0,
+      "quality_accepted_count": null,
+      "hardware_energy_cost": null,
+      "semantic_review": "not included in automatic joint pass"
+    },
+    "sft_ndl300/P0": {
+      "n": 24,
+      "independent_cases": 12,
+      "length_pass": 9,
+      "six_paragraphs": 9,
+      "repeat_flags": 0,
+      "token_caps": 0,
+      "missing_name_outputs": 0,
+      "explicit_relation_warnings": 0,
+      "mechanical_joint_pass": 5,
+      "mean_words": 173.875,
+      "mean_ndl": 0.8485577446451896,
+      "ndl_ge90": 2,
+      "length_and_ndl90": 0,
+      "wall_seconds_p50": 4.408381520479452,
+      "wall_seconds_p95": 6.348674708046019,
+      "paid_api_usd": 0,
+      "automatic_retries": 0,
+      "quality_accepted_count": null,
+      "hardware_energy_cost": null,
+      "semantic_review": "not included in automatic joint pass"
+    },
+    "sft_ndl300/P1": {
+      "n": 24,
+      "independent_cases": 12,
+      "length_pass": 4,
+      "six_paragraphs": 17,
+      "repeat_flags": 0,
+      "token_caps": 0,
+      "missing_name_outputs": 0,
+      "explicit_relation_warnings": 0,
+      "mechanical_joint_pass": 4,
+      "mean_words": 137.83333333333334,
+      "mean_ndl": 0.8571681898833309,
+      "ndl_ge90": 4,
+      "length_and_ndl90": 0,
+      "wall_seconds_p50": 3.512618979497347,
+      "wall_seconds_p95": 5.936187083018012,
+      "paid_api_usd": 0,
+      "automatic_retries": 0,
+      "quality_accepted_count": null,
+      "hardware_energy_cost": null,
+      "semantic_review": "not included in automatic joint pass"
+    }
+  },
+  "contrasts": [
+    {
+      "left": "base/P0",
+      "right": "base/P1",
+      "paired_clusters": 12,
+      "length_pass_difference": 0.08333333333333333,
+      "cluster_bootstrap95": [
+        0,
+        0.20833333333333334
+      ]
+    },
+    {
+      "left": "sft_original300/P0",
+      "right": "sft_original300/P1",
+      "paired_clusters": 12,
+      "length_pass_difference": -0.041666666666666664,
+      "cluster_bootstrap95": [
+        -0.125,
+        0
+      ]
+    },
+    {
+      "left": "sft_ndl300/P0",
+      "right": "sft_ndl300/P1",
+      "paired_clusters": 12,
+      "length_pass_difference": -0.20833333333333334,
+      "cluster_bootstrap95": [
+        -0.4583333333333333,
+        0.041666666666666664
+      ]
+    },
+    {
+      "left": "base/P0",
+      "right": "sft_original300/P0",
+      "paired_clusters": 12,
+      "length_pass_difference": 0.125,
+      "cluster_bootstrap95": [
+        0,
+        0.25
+      ]
+    },
+    {
+      "left": "base/P1",
+      "right": "sft_original300/P1",
+      "paired_clusters": 12,
+      "length_pass_difference": 0.0,
+      "cluster_bootstrap95": [
+        -0.16666666666666666,
+        0.16666666666666666
+      ]
+    },
+    {
+      "left": "sft_original300/P0",
+      "right": "sft_ndl300/P0",
+      "paired_clusters": 12,
+      "length_pass_difference": 0.25,
+      "cluster_bootstrap95": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "left": "sft_original300/P1",
+      "right": "sft_ndl300/P1",
+      "paired_clusters": 12,
+      "length_pass_difference": 0.08333333333333333,
+      "cluster_bootstrap95": [
+        -0.08333333333333333,
+        0.2916666666666667
+      ]
+    }
+  ],
+  "data_only_effect_identified": false,
+  "reason": "NDL checkpoint changes data, rank, training system, LR and optimizer recovery; only checkpoint-package effect identified.",
+  "latency_limit": "single Mac exploratory wall time; some runs overlap local compilation/tests; not a clean production throughput benchmark",
+  "source_sha256": "42b419f394c0419e9ef6d7e7811c5dc1a3689fd60981ff23587dddd9c8359ef4",
+  "paid_api_calls": 0
+}
